@@ -1,0 +1,1 @@
+ select *from emps where name='raju';
