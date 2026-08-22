@@ -1,0 +1,1 @@
+select title , rating FROM book where rating=(select MAX(rating) from book);

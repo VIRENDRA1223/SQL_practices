@@ -1,0 +1,1 @@
+select * from author inner join book on book.au_id=author.au_id;

@@ -1,0 +1,1 @@
+select avg(rating) from book;
