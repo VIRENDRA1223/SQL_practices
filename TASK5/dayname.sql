@@ -1,0 +1,1 @@
+select dayname('2003-02-12')

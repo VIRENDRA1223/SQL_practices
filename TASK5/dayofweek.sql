@@ -1,0 +1,1 @@
+select dayofweek('2003-12-02')

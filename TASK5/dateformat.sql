@@ -1,0 +1,1 @@
+select date_format(now(),'%D %a at %T') 

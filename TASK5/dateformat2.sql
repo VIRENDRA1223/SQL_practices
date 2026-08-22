@@ -1,0 +1,1 @@
+select date_format(now(),'%M %D  %Y') 

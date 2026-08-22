@@ -1,0 +1,1 @@
+select distinct dept from emps;

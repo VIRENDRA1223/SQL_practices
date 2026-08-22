@@ -1,0 +1,1 @@
+select monthname('2003-02-12')

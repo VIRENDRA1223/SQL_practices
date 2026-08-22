@@ -1,0 +1,1 @@
+select * from emps order by salary desc ;

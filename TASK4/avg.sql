@@ -1,0 +1,1 @@
+select dept, avg(salary) from emps group by dept;
